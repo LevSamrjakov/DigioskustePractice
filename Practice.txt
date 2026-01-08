@@ -1,0 +1,13 @@
+GitHub is an online platform for storing, sharing, and collaborating on code using Git (a version control system).
+
+Who uses it:
+
+Software developers (to write and manage code)
+
+Teams and companies (to collaborate on projects)
+
+Open-source contributors (to share code publicly)
+
+Students and educators (for learning and assignments)
+
+Researchers & technical writers (for versioned documents)
