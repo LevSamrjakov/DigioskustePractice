@@ -37,3 +37,5 @@ Companies: Managing real software products and internal tools
 Freelancing: Sharing work with clients and teams
 
 Personal projects: Apps, websites, automation, notes
+
+GitHub history: GitHub Inc. was founded in 2008 by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett. The GitHub service was also made publicly available in 2008, providing developers with a web-based platform to host Git repositories and collaborate on software projects, which quickly made it a central hub for open-source and professional development.
